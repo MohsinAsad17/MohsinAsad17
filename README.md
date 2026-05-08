@@ -4,6 +4,8 @@
 
 **Computer Science Undergraduate @ Knox College** *Focused on Software Development, Hardware Systems, and the foundations of Cybersecurity.*
 
+Currently working through TryHackMe — focused on offensive security and OSINT
+
 ---
 ### 📫 Get In Touch
 
