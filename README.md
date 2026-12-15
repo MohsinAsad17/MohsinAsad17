@@ -2,7 +2,7 @@
 
 # Hi there, I am Mohsin
 
-**Computer Science Undergraduate @ Knox College** *Focused on research in Biometric systems*
+**Computer Science Undergraduate @ Knox College** *Focused on research in security and privacy of Biometric systems*
 
 ---
 ### 📫 Get In Touch
