@@ -2,9 +2,7 @@
 
 # Hi there, I am Mohsin
 
-**Computer Science Undergraduate @ Knox College** *Focused on Software Development, Hardware Systems, and the foundations of Cybersecurity.*
-
-Currently working through TryHackMe — focused on offensive security and OSINT
+**Computer Science Undergraduate @ Knox College** *Focused on research in Biometric systems*
 
 ---
 ### 📫 Get In Touch
